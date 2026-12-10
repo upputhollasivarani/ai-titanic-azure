@@ -17,8 +17,8 @@ st.write("Enter passenger details to predict survival probability.")
 # Load saved model and features
 @st.cache_resource
 def load_model():
-    model = joblib.load("titanic_model.pk1")
-    model_features = joblib.load("model_features.pk1")
+    model = joblib.load("titanic_model.pkl")
+    model_features = joblib.load("model_features.pkl")
 
     # Check whether model is trained
     if not hasattr(model, "coef_"):
