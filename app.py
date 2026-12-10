@@ -17,8 +17,8 @@ st.write("Enter passenger details to predict survival probability.")
 # Load saved model and features
 @st.cache_resource
 def load_model():
-    model = joblib.load("titanic_model.pkl")
-    model_features = joblib.load("model_features.pkl")
+    model = joblib.load("titanic_model.pk1")
+    model_features = joblib.load("model_features.pk1")
 
     # Check whether model is trained
     if not hasattr(model, "coef_"):
@@ -129,3 +129,4 @@ if st.button("Predict Survival", type="primary"):
 
     except Exception as e:
         st.error(f"Prediction error: {e}")
+
